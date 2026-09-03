@@ -162,18 +162,6 @@ Then open:
 http://localhost:5173
 ```
 
-## Screenshots
-
-Add screenshots of the dashboard here after pushing the project to GitHub.
-
-For example:
-
-```text
-Dashboard
-Transactions
-Analytics
-```
-
 ## What I Learned
 
 While building this project, I practiced:
@@ -198,9 +186,5 @@ Some features that could be added in the future:
 * Cloud deployment
 
 ## Author
+Divya Kandikatla
 
-**Divya Kandikatla**
-
-MS in Computer Science | Full Stack Developer
-
-Built as a full-stack learning  project.
