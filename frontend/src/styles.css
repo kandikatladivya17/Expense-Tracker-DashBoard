@@ -1,0 +1,442 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+  color: #182235;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* =========================
+   Sidebar
+   ========================= */
+
+aside {
+  width: 230px;
+  background: #111827;
+  color: white;
+  padding: 30px 20px;
+  flex-shrink: 0;
+}
+
+aside h2 {
+  margin: 0 0 40px;
+  font-size: 22px;
+}
+
+aside p {
+  padding: 12px;
+  border-radius: 8px;
+  color: #aeb7c5;
+  margin: 6px 0;
+  cursor: pointer;
+}
+
+aside p:hover {
+  background: #1f2937;
+  color: white;
+}
+
+.active {
+  background: #273247;
+  color: white !important;
+}
+
+/* =========================
+   Main
+   ========================= */
+
+main {
+  flex: 1;
+  padding: 35px;
+  max-width: 1500px;
+  margin: auto;
+  width: 100%;
+}
+
+/* =========================
+   Header
+   ========================= */
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+header small {
+  letter-spacing: 2px;
+  color: #7c8798;
+  font-size: 11px;
+}
+
+h1 {
+  margin: 7px 0;
+  font-size: 30px;
+}
+
+header span {
+  color: #7c8798;
+}
+
+header button {
+  border: 0;
+  border-radius: 8px;
+  padding: 11px 16px;
+  background: #182235;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+header button:hover {
+  background: #273247;
+  transform: translateY(-1px);
+}
+
+/* =========================
+   Cards
+   ========================= */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #e5e9ef;
+  border-radius: 14px;
+  padding: 20px;
+  transition: 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.06);
+}
+
+.card span {
+  display: block;
+  color: #7c8798;
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+.card strong {
+  font-size: 24px;
+  display: block;
+  word-break: break-word;
+}
+
+/* =========================
+   Panels
+   ========================= */
+
+.panel {
+  background: white;
+  border: 1px solid #e5e9ef;
+  border-radius: 14px;
+  padding: 20px;
+  overflow: hidden;
+}
+
+.panel h2 {
+  font-size: 17px;
+  margin-top: 0;
+  margin-bottom: 18px;
+}
+
+/* =========================
+   Charts
+   ========================= */
+
+.charts {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+/* =========================
+   Bottom
+   ========================= */
+
+.bottom {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 18px;
+}
+
+/* =========================
+   Filters
+   ========================= */
+
+.filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.filters input,
+.filters select {
+  padding: 10px 12px;
+  border: 1px solid #dfe4ec;
+  border-radius: 8px;
+  font-size: 14px;
+  background: white;
+  outline: none;
+}
+
+.filters input:focus,
+.filters select:focus {
+  border-color: #667085;
+}
+
+.filters input[type="text"] {
+  min-width: 220px;
+}
+
+.filters button {
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #eef1f5;
+  color: #344054;
+  font-weight: bold;
+}
+
+.filters button:hover {
+  background: #dfe4ec;
+}
+
+/* =========================
+   Table
+   ========================= */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+th {
+  text-align: left;
+  padding: 12px 7px;
+  border-bottom: 2px solid #e8ebf0;
+  color: #667085;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+td {
+  text-align: left;
+  padding: 13px 7px;
+  border-bottom: 1px solid #edf0f4;
+  white-space: nowrap;
+}
+
+tbody tr:hover {
+  background: #f8fafc;
+}
+
+/* =========================
+   Transaction Type
+   ========================= */
+
+.income {
+  color: #16803c;
+  font-weight: bold;
+}
+
+.expense {
+  color: #c23b3b;
+  font-weight: bold;
+}
+
+/* =========================
+   Action Buttons
+   ========================= */
+
+.edit {
+  background: #eef2ff;
+  color: #374151;
+  border: 0;
+  border-radius: 6px;
+  padding: 6px 9px;
+  margin-right: 6px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.edit:hover {
+  background: #e0e7ff;
+}
+
+.delete {
+  background: #fff1f2;
+  color: #c23b3b;
+  border: 0;
+  border-radius: 6px;
+  padding: 6px 9px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.delete:hover {
+  background: #ffe4e6;
+}
+
+/* =========================
+   Form
+   ========================= */
+
+form {
+  display: grid;
+  gap: 14px;
+}
+
+label {
+  font-size: 12px;
+  font-weight: bold;
+  color: #596579;
+  display: grid;
+  gap: 6px;
+}
+
+input,
+select {
+  padding: 10px 12px;
+  border: 1px solid #dfe4ec;
+  border-radius: 7px;
+  background: white;
+  font-size: 14px;
+  outline: none;
+}
+
+input:focus,
+select:focus {
+  border-color: #667085;
+}
+
+form > button {
+  border: 0;
+  border-radius: 8px;
+  padding: 11px 16px;
+  background: #182235;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+form > button:hover {
+  background: #273247;
+}
+
+/* Cancel button */
+
+form > button[type="button"] {
+  background: #eef1f5;
+  color: #344054;
+}
+
+form > button[type="button"]:hover {
+  background: #dfe4ec;
+}
+
+/* =========================
+   Empty State
+   ========================= */
+
+.panel > p {
+  color: #7c8798;
+  text-align: center;
+  padding: 25px 10px;
+  margin: 0;
+}
+
+/* =========================
+   Responsive
+   ========================= */
+
+@media (max-width: 1100px) {
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .charts,
+  .bottom {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 950px) {
+  aside {
+    display: none;
+  }
+
+  main {
+    padding: 20px;
+  }
+
+  header {
+    align-items: flex-start;
+    gap: 15px;
+    flex-direction: column;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 650px) {
+  main {
+    padding: 14px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  .panel {
+    padding: 15px;
+  }
+
+  .filters {
+    flex-direction: column;
+  }
+
+  .filters input,
+  .filters select,
+  .filters input[type="text"] {
+    width: 100%;
+    min-width: 0;
+  }
+
+  /* Allow table to scroll horizontally */
+  .panel {
+    overflow-x: auto;
+  }
+
+  form {
+    min-width: 0;
+  }
+}
