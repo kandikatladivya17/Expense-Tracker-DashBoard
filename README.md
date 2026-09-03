@@ -102,7 +102,7 @@ The React frontend sends requests to the Spring Boot backend. The backend handle
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-github-repository-url>
+git clone https://github.com/kandikatladivya17/expense-tracker-dashboard.git
 cd expense-tracker-dashboard
 ```
 
